@@ -2,6 +2,14 @@
   <img src="assets/omega-theta.svg" alt="OmegaTheta logo" width="120" />
 </p>
 
+<!-- omega-product-overview -->
+# Ω.Θ — OmegaTheta
+
+Wallet distribution and blockchain asset management, powered by CID Wallet.
+
+---
+<!-- end omega-product-overview -->
+
 # OmegaTheta (Ω.Θ)
 
 Official Omega Ecosystem Wallet distribution — **Powered by [CID Wallet](https://github.com/MoneyLab-Finance/CIDWallet)**.
