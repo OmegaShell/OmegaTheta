@@ -1,12 +1,12 @@
 # OmegaTheta (Ω.Θ)
 
-Official Omega Ecosystem Wallet distribution — **Powered by [CID Wallet](https://github.com/SoheilNikzad/CID-Wallet)**.
+Official Omega Ecosystem Wallet distribution — **Powered by [CID Wallet](https://github.com/MoneyLab-Finance/CIDWallet)**.
 
 ## Architecture
 
 - **Upstream Base:** `backmeupplz/plainwallet` (MIT)
-- **Core Wallet:** `SoheilNikzad/CID-Wallet` (MIT) — all core wallet, E2EE (`omega-e2ee-v1`), CID v2 identity/messaging, AI Agent MCP bridge, and Tardi cold QR code lives here.
-- **This Repository (`SoheilNikzad/OmegaTheta`):** Applies the official `Ω.Θ` Bitcoin-orange (`#F7931A`) branding overlay, RAAKH L2 / Omega Pi defaults, and explicit `Powered by CID Wallet` attribution, and automatically syncs from `SoheilNikzad/CID-Wallet` via GitHub Actions.
+- **Core Wallet:** `MoneyLab-Finance/CIDWallet` (MIT) — all core wallet, E2EE (`omega-e2ee-v1`), CID v2 identity/messaging, AI Agent MCP bridge, and Tardi cold QR code lives here.
+- **This Repository (`OmegaShell/OmegaTheta`):** Applies the official `Ω.Θ` Bitcoin-orange (`#F7931A`) branding overlay, RAAKH L2 / Omega Pi defaults, and explicit `Powered by CID Wallet` attribution, and automatically syncs from `MoneyLab-Finance/CIDWallet` via GitHub Actions.
 
 ## Local Sync, Build & Verification
 

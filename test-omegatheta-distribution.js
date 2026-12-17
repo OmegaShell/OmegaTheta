@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 
 const syncState = JSON.parse(readFileSync('SYNC_STATE.json', 'utf8'))
-assert.equal(syncState.sourceRepo, 'SoheilNikzad/CID-Wallet')
+assert.equal(syncState.sourceRepo, 'MoneyLab-Finance/CIDWallet')
 assert.match(syncState.commitSha, /^[0-9a-f]{40}$/)
 
 const wxt = readFileSync('wallet/wxt.config.ts', 'utf8')
@@ -17,7 +17,7 @@ assert.ok(inpage.includes("rdns: 'ir.omega.theta'"))
 const popupHtml = readFileSync('wallet/entrypoints/popup/index.html', 'utf8')
 assert.ok(popupHtml.includes('<title>OmegaTheta (Ω.Θ)</title>'))
 assert.ok(popupHtml.includes('Powered by CID Wallet'))
-assert.ok(popupHtml.includes('https://github.com/SoheilNikzad/CID-Wallet'))
+assert.ok(popupHtml.includes('https://github.com/MoneyLab-Finance/CIDWallet'))
 
 const iconSvg = readFileSync('wallet/assets/icon.svg', 'utf8')
 assert.ok(iconSvg.includes('#F7931A'))

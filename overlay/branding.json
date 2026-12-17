@@ -6,7 +6,7 @@
   "rdns": "ir.omega.theta",
   "firefoxId": "omegatheta@omega.ir",
   "attributionText": "Powered by CID Wallet",
-  "attributionRepo": "https://github.com/SoheilNikzad/CID-Wallet",
-  "upstreamCoreRepo": "https://github.com/SoheilNikzad/CID-Wallet.git",
+  "attributionRepo": "https://github.com/MoneyLab-Finance/CIDWallet",
+  "upstreamCoreRepo": "https://github.com/MoneyLab-Finance/CIDWallet.git",
   "defaultChainId": 919193
 }

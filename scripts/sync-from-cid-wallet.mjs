@@ -38,7 +38,7 @@ try {
   writeFileSync(
     join(rootDir, 'SYNC_STATE.json'),
     JSON.stringify({
-      sourceRepo: 'SoheilNikzad/CID-Wallet',
+      sourceRepo: 'MoneyLab-Finance/CIDWallet',
       branch: 'main',
       commitSha,
       commitShort,

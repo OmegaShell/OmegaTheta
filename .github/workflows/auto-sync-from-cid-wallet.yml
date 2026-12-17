@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Sync latest core from SoheilNikzad/CID-Wallet & apply Ω.Θ overlay
+      - name: Sync latest core from MoneyLab-Finance/CIDWallet & apply Ω.Θ overlay
         run: node scripts/sync-from-cid-wallet.mjs
 
       - name: Install wallet dependencies, build & run full test suite
