@@ -5,7 +5,32 @@
 <!-- omega-product-overview -->
 # Ω.Θ — OmegaTheta
 
-Wallet distribution and blockchain asset management, powered by CID Wallet.
+### Blockchain Wallets & Digital Asset Management
+
+Powered by CID Wallet. OmegaTheta is the official wallet distribution of the OmegaShell ecosystem, designed to connect users, digital assets and blockchain applications.
+
+## Capabilities & Development Goals
+
+- Blockchain wallet management
+- Digital asset transfers and transaction signing
+- Multi-blockchain connectivity
+- Cryptographic identity integration
+- Authorized AI-assisted wallet interaction
+- Offline and cold-wallet workflows.
+
+## Ecosystem Integration
+
+OmegaTheta is designed to connect with OmegaPi, OmegaIota, OmegaTau and Omega AI.
+
+## Current Status
+
+CID Wallet distribution with Omega-specific branding and an automated upstream synchronization workflow.
+
+## Origin & License
+
+Powered by MoneyLab's [CID Wallet](https://github.com/MoneyLab-Finance/CIDWallet), originally derived from [PlainWallet](https://github.com/backmeupplz/plainwallet). MIT licensing and upstream attribution are preserved.
+
+[OmegaShell ecosystem](https://github.com/OmegaShell)
 
 ---
 <!-- end omega-product-overview -->
