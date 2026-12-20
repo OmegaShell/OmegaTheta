@@ -8,27 +8,23 @@
 
 Powered by CID Wallet. OmegaTheta is the official wallet distribution of the OmegaShell ecosystem, designed to connect users, digital assets and blockchain applications.
 
-<!-- omega-readiness-v1 -->
+<!-- omega-maturity-v2 -->
 
 ## Development at a glance
 
-**Selected wallet distribution** · ■■□□□ **2/5** · updated 2026-12-21
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-2.svg" width="156" alt="Development — 2/6"/> **Development · 2/6** — CID Wallet integration
 
-CID Wallet is the selected engine; its synchronization baseline exists. Current end-to-end wallet tests are not independently verified.
+CID Wallet is selected and synchronization exists; a current runnable OmegaTheta build has not been independently verified.
 
 **Source strategy:** Selected foundation: [CID Wallet](https://github.com/MoneyLab-Finance/CIDWallet); [sync record](SYNC_STATE.json).
 
-**Next release gate:** Verify upstream synchronization and test wallet operations and integrations.
+**Next step:** Verify upstream synchronization and test wallet operations and integrations.
 
-<details><summary>How to read readiness</summary>
+**Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
 
-R&D publication on rpcnode.ir is independent of commercial deployment approval.
-
-</details>
-
-<!-- end omega-readiness-v1 -->
+<!-- end omega-maturity-v2 -->
 
 ## Capabilities & Development Goals
 
