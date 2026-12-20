@@ -8,6 +8,28 @@
 
 Powered by CID Wallet. OmegaTheta is the official wallet distribution of the OmegaShell ecosystem, designed to connect users, digital assets and blockchain applications.
 
+<!-- omega-readiness-v1 -->
+
+## Development at a glance
+
+**Selected wallet distribution** · ■■□□□ **2/5** · updated 2026-12-21
+
+CID Wallet is the selected engine; its synchronization baseline exists. Current end-to-end wallet tests are not independently verified.
+
+**Source strategy:** Selected foundation: [CID Wallet](https://github.com/MoneyLab-Finance/CIDWallet); [sync record](SYNC_STATE.json).
+
+**Next release gate:** Verify upstream synchronization and test wallet operations and integrations.
+
+<details><summary>How to read readiness</summary>
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+R&D publication on rpcnode.ir is independent of commercial deployment approval.
+
+</details>
+
+<!-- end omega-readiness-v1 -->
+
 ## Capabilities & Development Goals
 
 - Blockchain wallet management
